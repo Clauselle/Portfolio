@@ -4,24 +4,27 @@ import { GraduationCap, Briefcase } from "lucide-react";
 const timeline = [
   {
     icon: GraduationCap,
-    title: "Computer Science Engineering",
-    subtitle: "University — Software Engineering",
-    description: "Comprehensive study of computer science fundamentals, algorithms, data structures, and software engineering principles.",
+    title: "Ingénierie Informatique",
+    subtitle: "Université — Génie Logiciel",
+    description:
+      "Formation approfondie en informatique, couvrant les fondamentaux de l'informatique, les algorithmes, les structures de données et les principes du génie logiciel.",
     period: "2020 — 2023",
   },
   {
     icon: GraduationCap,
-    title: "Software Engineering Specialization",
-    subtitle: "Software Engineering & Databases",
-    description: "Deep specialization in software architecture, design patterns, database systems, and UML modeling.",
+    title: "Spécialisation en Génie Logiciel",
+    subtitle: "Génie Logiciel & Bases de Données",
+    description:
+      "Spécialisation approfondie en architecture logicielle, patrons de conception, systèmes de bases de données et modélisation UML.",
     period: "2023 — 2025",
   },
   {
     icon: Briefcase,
-    title: "Fullstack Developer",
-    subtitle: "Projects & Freelance",
-    description: "Building modern web applications with Java, Spring Boot, React, and PostgreSQL. Designing database schemas and scalable architectures.",
-    period: "2024 — Present",
+    title: "Développeuse Fullstack",
+    subtitle: "Projets & Freelance",
+    description:
+      "Conception et développement d'applications web modernes avec Java, Spring Boot, React et PostgreSQL. Conception de schémas de bases de données et d'architectures évolutives.",
+    period: "2024 — Aujourd'hui",
   },
 ];
 
@@ -35,13 +38,16 @@ const ExperienceSection = () => {
           viewport={{ once: true, margin: "-100px" }}
           transition={{ duration: 0.6 }}
         >
-          <h2 className="font-mono text-sm text-secondary mb-2">{"// Experience"}</h2>
+          <h2 className="font-mono text-sm text-secondary mb-2">
+            {"// Expérience"}
+          </h2>
+
           <h3 className="text-3xl md:text-4xl font-bold mb-12">
-            My <span className="text-gradient">Journey</span>
+            Mon <span className="text-gradient">Parcours</span>
           </h3>
 
           <div className="relative max-w-2xl mx-auto">
-            {/* Vertical line */}
+            {/* Ligne verticale */}
             <div className="absolute left-6 top-0 bottom-0 w-px bg-gradient-to-b from-primary via-secondary to-accent" />
 
             <div className="space-y-10">
@@ -54,7 +60,7 @@ const ExperienceSection = () => {
                   transition={{ delay: i * 0.15, duration: 0.5 }}
                   className="relative pl-16"
                 >
-                  {/* Dot */}
+                  {/* Point */}
                   <div className="absolute left-3.5 top-1 w-5 h-5 rounded-full bg-background border-2 border-primary flex items-center justify-center">
                     <div className="w-2 h-2 rounded-full bg-primary" />
                   </div>
@@ -62,11 +68,23 @@ const ExperienceSection = () => {
                   <div className="glass rounded-xl p-5 hover:border-primary/50 transition-colors">
                     <div className="flex items-center gap-2 mb-1">
                       <item.icon size={16} className="text-secondary" />
-                      <span className="font-mono text-xs text-secondary">{item.period}</span>
+
+                      <span className="font-mono text-xs text-secondary">
+                        {item.period}
+                      </span>
                     </div>
-                    <h4 className="font-bold text-foreground">{item.title}</h4>
-                    <p className="text-sm text-primary mb-2">{item.subtitle}</p>
-                    <p className="text-sm text-muted-foreground">{item.description}</p>
+
+                    <h4 className="font-bold text-foreground">
+                      {item.title}
+                    </h4>
+
+                    <p className="text-sm text-primary mb-2">
+                      {item.subtitle}
+                    </p>
+
+                    <p className="text-sm text-muted-foreground">
+                      {item.description}
+                    </p>
                   </div>
                 </motion.div>
               ))}

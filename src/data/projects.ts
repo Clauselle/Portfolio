@@ -10,42 +10,80 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-    title: "Crowdfunding Platform",
+    title: "PrediStock",
+
     description:
-      "A full-featured crowdfunding platform enabling users to create, manage, and fund projects with real-time transaction tracking.",
+      "Une application web de gestion de stock structurée autour d'un pipeline de traitement des données permettant d'anticiper les ruptures et les surstocks grâce à des modèles de Machine Learning.",
+
     features: [
-      "Project management dashboard",
-      "Donation & payment system",
-      "User dashboard with analytics",
-      "Transaction management",
+      "Import et traitement des données de stock et de ventes",
+      "Nettoyage et préparation des données",
+      "Prévision des besoins en réapprovisionnement",
+      "Détection des risques de rupture et de surstock",
+      "Tableau de bord avec indicateurs et alertes",
     ],
-    technologies: ["Java", "Spring Boot", "Hibernate", "PostgreSQL", "Tailwind CSS"],
-    githubUrl: "#",
+
+    technologies: [
+      "Python",
+      "Django REST Framework",
+      "React",
+      "TypeScript",
+      "PostgreSQL",
+      "Pandas",
+      "Scikit-learn",
+      "XGBoost",
+      "LightGBM",
+    ],
+
+    githubUrl: "https://github.com/Clauselle/PrediStock",
   },
+
   {
-    title: "Task Management App",
+    title: "Plateforme de financement participatif",
+
     description:
-      "A collaborative task management web application with a modern interface for teams to organize and track work efficiently.",
+      "Une plateforme web permettant aux utilisateurs de créer, gérer et financer des projets, avec un système de suivi des contributions et des transactions.",
+
     features: [
-      "Task creation & assignment",
-      "Team collaboration features",
-      "Modern drag-and-drop UI",
-      "Real-time updates",
+      "Création et gestion des projets",
+      "Système de financement et de contributions",
+      "Gestion des utilisateurs",
+      "Suivi des contributions et transactions",
+      "Tableau de bord de suivi",
     ],
-    technologies: ["React", "Node.js", "PostgreSQL", "Tailwind CSS"],
-    githubUrl: "#",
+
+    technologies: [
+      "Java",
+      "Hibernate",
+      "PostgreSQL",
+      "Tailwind CSS",
+    ],
+
+    githubUrl: "https://github.com/Clauselle/CrowdFunding",
   },
+
   {
-    title: "Data Dashboard",
+    title: "Monitoring des virements bancaires",
+
     description:
-      "An interactive data visualization dashboard with real-time statistics, charts, and comprehensive analytics views.",
+      "Une application web dédiée au monitoring des virements bancaires permettant de suivre les opérations, leur statut et leur évolution à travers une interface centralisée.",
+
     features: [
-      "Real-time data visualization",
-      "Interactive charts & graphs",
-      "Statistical analytics",
-      "Export functionality",
+      "Suivi des virements bancaires",
+      "Visualisation du statut des opérations",
+      "Recherche et filtrage des virements",
+      "Tableau de bord de monitoring",
+      "Suivi des opérations en temps réel",
     ],
-    technologies: ["React", "Recharts", "REST API", "Tailwind CSS"],
-    githubUrl: "#",
+
+    technologies: [
+      "React",
+      "TypeScript",
+      "API REST",
+      "PostgreSQL",
+      "Tailwind CSS",
+    ],
+
+    githubUrl: "https://github.com/Clauselle/monitoring_virements",
   },
 ];

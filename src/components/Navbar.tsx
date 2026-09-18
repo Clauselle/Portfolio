@@ -3,10 +3,11 @@ import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X } from "lucide-react";
 
 const navLinks = [
-  { label: "About", href: "#about" },
-  { label: "Skills", href: "#skills" },
-  { label: "Projects", href: "#projects" },
-  { label: "Experience", href: "#experience" },
+  { label: "À propos", href: "#about" },
+  { label: "Compétences", href: "#skills" },
+  { label: "Projets", href: "#projects" },
+  { label: "CV", href: "#cv" },
+  { label: "Parcours", href: "#experience" },
   { label: "Terminal", href: "#terminal" },
   { label: "Contact", href: "#contact" },
 ];
@@ -17,7 +18,9 @@ const Navbar = () => {
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 50);
+
     window.addEventListener("scroll", onScroll);
+
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
@@ -31,11 +34,15 @@ const Navbar = () => {
       }`}
     >
       <div className="container mx-auto flex items-center justify-between py-4 px-4">
-        <a href="#" className="font-mono text-lg font-bold text-gradient">
+        {/* Logo */}
+        <a
+          href="#"
+          className="font-mono text-lg font-bold text-gradient"
+        >
           {"<CR />"}
         </a>
 
-        {/* Desktop */}
+        {/* Navigation Desktop */}
         <ul className="hidden md:flex gap-6">
           {navLinks.map((l) => (
             <li key={l.href}>
@@ -49,13 +56,17 @@ const Navbar = () => {
           ))}
         </ul>
 
-        {/* Mobile toggle */}
-        <button className="md:hidden text-foreground" onClick={() => setOpen(!open)}>
+        {/* Bouton menu mobile */}
+        <button
+          className="md:hidden text-foreground"
+          onClick={() => setOpen(!open)}
+          aria-label={open ? "Fermer le menu" : "Ouvrir le menu"}
+        >
           {open ? <X size={24} /> : <Menu size={24} />}
         </button>
       </div>
 
-      {/* Mobile menu */}
+      {/* Menu mobile */}
       <AnimatePresence>
         {open && (
           <motion.div

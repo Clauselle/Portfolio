@@ -26,14 +26,14 @@ export const skillCategories: SkillCategory[] = [
     title: "Backend",
     color: "secondary",
     skills: [
-      { name: "Java", level: 90 },
-      { name: "Spring Boot", level: 85 },
+      { name: "Python", level: 90 },
+      { name: "PHP", level: 85 },
       { name: "Node.js", level: 80 },
-      { name: "PHP", level: 75 },
+      { name: "Java", level: 75 },
     ],
   },
   {
-    title: "Database",
+    title: "Base de Données",
     color: "accent",
     skills: [
       { name: "PostgreSQL", level: 92 },
@@ -43,7 +43,7 @@ export const skillCategories: SkillCategory[] = [
     ],
   },
   {
-    title: "Other",
+    title: "Autres",
     color: "primary",
     skills: [
       { name: "Git", level: 90 },

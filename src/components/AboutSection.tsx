@@ -11,34 +11,60 @@ const AboutSection = () => {
           viewport={{ once: true, margin: "-100px" }}
           transition={{ duration: 0.6 }}
         >
-          <h2 className="font-mono text-sm text-secondary mb-2">{"// About me"}</h2>
+          <h2 className="font-mono text-sm text-secondary mb-2">
+            {"// À propos de moi"}
+          </h2>
+
           <h3 className="text-3xl md:text-4xl font-bold mb-8">
-            Passionate <span className="text-gradient">Engineer</span>
+            Ingénieure <span className="text-gradient">Passionnée</span>
           </h3>
 
           <div className="grid md:grid-cols-2 gap-12 items-start">
             <div className="space-y-4 text-muted-foreground leading-relaxed">
               <p>
-                I'm a Software Engineer with a strong foundation in computer science, specializing in 
-                software engineering and database systems. I'm passionate about designing robust, 
-                scalable architectures and crafting elegant solutions to complex problems.
+                Je suis ingénieure logiciel avec une solide formation en
+                informatique, spécialisée en génie logiciel et en systèmes de
+                bases de données. Je suis passionnée par la conception
+                d'architectures robustes et évolutives ainsi que par la
+                création de solutions élégantes à des problèmes complexes.
               </p>
+
               <p>
-                My expertise spans fullstack development — from building responsive user interfaces 
-                with React to designing resilient backend systems with Java and Spring Boot. I have a 
-                deep understanding of relational databases, data modeling, and performance optimization.
+                Mon expertise couvre le développement fullstack, de la
+                conception d'interfaces utilisateur responsives avec React à
+                la mise en place de systèmes backend performants. Je possède
+                également de solides connaissances en bases de données
+                relationnelles, en modélisation des données et en optimisation
+                des performances.
               </p>
+
               <p>
-                I thrive in collaborative environments and enjoy turning ideas into production-ready 
-                software that makes a real impact.
+                J'apprécie particulièrement les environnements collaboratifs
+                et j'aime transformer les idées en solutions logicielles
+                concrètes, fiables et prêtes à être mises en production.
               </p>
             </div>
 
             <div className="grid gap-4">
               {[
-                { icon: Code2, title: "Software Engineering", desc: "Clean code, design patterns, and scalable architectures", color: "primary" },
-                { icon: Database, title: "Database Design", desc: "Schema design, optimization, and data modeling with UML", color: "secondary" },
-                { icon: Layers, title: "Fullstack Development", desc: "End-to-end development from UI to server and data layer", color: "accent" },
+                {
+                  icon: Code2,
+                  title: "Génie Logiciel",
+                  desc: "Code propre, patrons de conception et architectures évolutives",
+                  color: "primary",
+                },
+                {
+                  icon: Database,
+                  title: "Conception de Bases de Données",
+                  desc: "Conception de schémas, optimisation et modélisation des données avec UML",
+                  color: "secondary",
+                },
+                {
+                  icon: Layers,
+                  title: "Développement Fullstack",
+                  desc: "Développement de bout en bout, de l'interface utilisateur au serveur et à la couche de données",
+                  color: "accent",
+                },
               ].map((item, i) => (
                 <motion.div
                   key={item.title}
@@ -48,12 +74,20 @@ const AboutSection = () => {
                   transition={{ delay: i * 0.15, duration: 0.5 }}
                   className="glass rounded-lg p-5 flex gap-4 items-start hover:border-primary/50 transition-colors group"
                 >
-                  <div className={`p-2 rounded-md bg-${item.color}/10 text-${item.color} group-hover:glow-${item.color} transition-all`}>
+                  <div
+                    className={`p-2 rounded-md bg-${item.color}/10 text-${item.color} group-hover:glow-${item.color} transition-all`}
+                  >
                     <item.icon size={24} />
                   </div>
+
                   <div>
-                    <h4 className="font-semibold text-foreground mb-1">{item.title}</h4>
-                    <p className="text-sm text-muted-foreground">{item.desc}</p>
+                    <h4 className="font-semibold text-foreground mb-1">
+                      {item.title}
+                    </h4>
+
+                    <p className="text-sm text-muted-foreground">
+                      {item.desc}
+                    </p>
                   </div>
                 </motion.div>
               ))}
